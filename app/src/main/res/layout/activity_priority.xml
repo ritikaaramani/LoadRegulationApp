@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/background">
+
+    <!-- Priority 1 -->
+    <EditText
+        android:id="@+id/priority1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:minHeight="48dp"
+        android:paddingVertical="12dp"
+        android:hint="@string/priority_1"
+        android:inputType="number"
+        android:autofillHints="number"/>
+
+    <!-- Priority 2 -->
+    <EditText
+        android:id="@+id/priority2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:minHeight="48dp"
+        android:paddingVertical="12dp"
+        android:hint="@string/priority_2"
+        android:inputType="number"
+        android:autofillHints="number"/>
+
+    <!-- Priority 3 -->
+    <EditText
+        android:id="@+id/priority3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:minHeight="48dp"
+        android:paddingVertical="12dp"
+        android:hint="@string/priority_3"
+        android:inputType="number"
+        android:autofillHints="number"/>
+
+    <!-- Priority 4 -->
+    <EditText
+        android:id="@+id/priority4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:minHeight="48dp"
+        android:paddingVertical="12dp"
+        android:hint="@string/priority_4"
+        android:inputType="number"
+        android:autofillHints="number"/>
+
+    <Button
+        android:id="@+id/btnSavePriority"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:minHeight="48dp"
+        android:backgroundTint="#282723"
+        android:textColor="@color/white"
+        android:text="@string/save_priorities"/>
+
+    <Button
+        android:id="@+id/btnBackToManual"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="@string/back_to_manual"
+        android:backgroundTint="#282723"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp" />
+
+
+</LinearLayout>

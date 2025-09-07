@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Load Regulation System</string>
+    <string name="connect_button">Connect</string>
+    <string name="status_text">Status: Not connected</string>
+    <string name="data_text">Awaiting data...</string>
+    <string name="threshold_hint">Enter threshold (W)</string>
+    <string name="bluetooth_not_supported">Bluetooth is not supported on this device.</string>
+    <string name="bluetooth_disabled">Please enable Bluetooth to continue.</string>
+    <string name="device_connected">Device connected successfully!</string>
+    <string name="device_not_found">Device not found</string>
+    <string name="connection_failed">Connection failed</string>
+    <string name="bluetooth_not_connected">Bluetooth not connected</string>
+
+    <!-- Relay strings -->
+    <string name="toggle_relay_1">Toggle Relay 1</string>
+    <string name="toggle_relay_2">Toggle Relay 2</string>
+    <string name="relay_1_on">Relay 1: ON</string>
+    <string name="relay_1_off">Relay 1: OFF</string>
+    <string name="relay_2_on">Relay 2: ON</string>
+    <string name="relay_2_off">Relay 2: OFF</string>
+
+    <!-- Relay status using placeholders -->
+    <string name="relay_status">Relay %1$d: %2$s</string>
+    <string name="command_failed">Failed to send command</string>
+
+    <!-- Device data display -->
+    <string name="device_1_data">Device 1:\nVoltage: %.1f V\nCurrent: %.2f A\nPower: %.1f W</string>
+    <string name="device_2_data">Device 2:\nVoltage: %.1f V\nCurrent: %.2f A\nPower: %.1f W</string>
+
+    <!-- Manual control UI -->
+    <string name="toggle_load">Toggle Load</string>
+    <string name="manual_control">Manual Control</string>
+    <string name="check_threshold">Check Threshold</string>
+    <string name="go_to_priority">Go to Load Priorities</string>
+    <string name="go_to_analysis">Go to Energy Analysis</string>
+    <string name="priority_saved">Priorities saved</string>
+    <string name="auto_cutoff">Auto cut-off triggered</string>
+    <string name="save_priority">Save Priority</string>
+    <string name="last_power">Last power reading: %.1f W</string>
+
+
+    <string name="readings_display">V: %.1f V\nI: %.2f A\nP: %.1f W</string>
+
+    <string name="load1_off">Load 1: OFF</string>
+    <string name="load2_off">Load 2: OFF</string>
+    <string name="load3_off">Load 3: OFF</string>
+    <string name="load4_off">Load 4: OFF</string>
+    <string name="Status">Status</string>
+
+    <string name="Last_power_reading">Last power reading:</string>
+    <string name="power_reading">Last power reading: %1$.1f W</string>
+
+    <string name="priority_1">Priority 1</string>
+    <string name="priority_2">Priority 2</string>
+    <string name="priority_3">Priority 3</string>
+    <string name="priority_4">Priority 4</string>
+    <string name="save_priorities">Save Priorities</string>
+
+    <string name="energy_analysis">Energy Analysis</string>
+    <string name="current_values">Current Values</string>
+    <string name="voltage">Voltage</string>
+    <string name="current">Current</string>
+    <string name="power">Power</string>
+    <string name="power_consumption">Power Consumption</string>
+    <string name="voltage_current_trend">Voltage/Current Trend</string>
+    <string name="energy_statistics">Energy Statistics</string>
+    <string name="today">Today</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+
+    <string name="threshold_description">Threshold input field</string>
+
+    <string name="load1">Load 1</string>
+    <string name="load2">Load 2</string>
+    <string name="load3">Load 3</string>
+    <string name="load4">Load 4</string>
+
+    <string name="status_placeholder">Status will appear here</string>
+
+    <string name="analysis_text">
+    Power: %.2f W\nVoltage: %.2f V\nCurrent: %.2f A\nEnergy Efficiency: %.2f %%\nTotal Energy: %.3f kWh\nTotal Bill: ₹%.2f
+</string>
+    <string name="energy_analysis_summary">Energy Analysis Summary</string>
+    <string name="power_chart_description">Line chart showing power data over time</string>
+    <string name="energy_chart_description">Energy chart</string>
+
+    <string name="energy_analysis_loading">Energy Analysis Loading...</string>
+
+    <string name="label_power">Power: %.2f W</string>
+    <string name="label_voltage">Voltage: %.2f V</string>
+    <string name="label_current">Current: %.2f A</string>
+    <string name="label_efficiency">Efficiency: %.2f %%</string>
+    <string name="label_energy">Total Energy: %.3f kWh</string>
+    <string name="label_bill">Total Bill: ₹%.2f</string>
+
+    <string name="auto_cutoff_with_power">Auto cutoff activated! Power was: %.2f W</string>
+
+    <string name="load_duration_title">Load ON Duration</string>
+    <string name="back_to_manual">Back to Manual Control</string>
+
+    <string name="load_1_duration">Load 1 Duration: %1$s</string>
+    <string name="load_2_duration">Load 2 Duration: %1$s</string>
+    <string name="load_3_duration">Load 3 Duration: %1$s</string>
+    <string name="load_4_duration">Load 4 Duration: %1$s</string>
+
+    <string name="load_duration_button">View Load Duration</string>
+
+</resources>

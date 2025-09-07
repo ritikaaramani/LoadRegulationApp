@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Threshold Input -->
+        <EditText
+            android:id="@+id/thresholdEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="@string/threshold_hint"
+            android:inputType="numberDecimal"
+            android:autofillHints="none"
+            android:textColor="#000000"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Load Buttons -->
+        <Button
+            android:id="@+id/btnLoad1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/load1_off"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnLoad2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/load2_off"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnLoad3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/load3_off"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnLoad4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/load4_off"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <!-- Status Text -->
+        <TextView
+            android:id="@+id/statusTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/Status"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginTop="24dp" />
+
+        <!-- Navigation Buttons -->
+        <Button
+            android:id="@+id/btnPriorityPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/go_to_priority"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnAnalysisPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/go_to_analysis"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <!-- Check Threshold Button -->
+        <Button
+            android:id="@+id/btnCheckThreshold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/check_threshold"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+        <!-- Load Duration Page Button -->
+        <Button
+            android:id="@+id/btnLoadDurationPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:text="@string/load_duration_button"
+            android:backgroundTint="#282723"
+            android:textColor="@color/white"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
